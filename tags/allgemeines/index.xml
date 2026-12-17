@@ -28,7 +28,7 @@
 &lt;p&gt;25596 Wacken&lt;/p&gt;
 &lt;p&gt;Tel:04827 / 998513&lt;/p&gt;
 &lt;p&gt;&lt;a href=&#34;mailto:janawa@wtnet.de&#34;&gt;janawa@wtnet.de&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;Anfahrt&#34; loading=&#34;lazy&#34; src=&#34;https://janawa.de/images/anfahrt.png&#34;&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;img alt=&#34;Anfahrt&#34; decoding=&#34;async&#34; loading=&#34;lazy&#34; src=&#34;https://janawa.de/images/anfahrt.png&#34;&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Mitglied werden</title>
