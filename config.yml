@@ -1,6 +1,6 @@
 baseURL: "https://janawa.de"
 title: "Janawa e. V."
-languageCode: de-DE
+locale: de-DE
 theme: "PaperMod"
 DefaultContentLanguage: "de"
 
